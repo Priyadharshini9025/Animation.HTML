@@ -86,7 +86,7 @@ body{
     /* margin-top: 20px; */
     /* border: 2px solid black; */
     border-radius: 15px;
-    background-color:    rgb(231, 13, 144);
+    background-color:rgb(231, 13, 144);
 }
 
 .left-arm{
@@ -109,7 +109,7 @@ body{
 .right-leg{
     margin: auto;
     margin-right: 30px;
-    width: 35px;
+    width: 40px;
     height: 110px;
     /* border: 2px solid black; */
     border-radius: 0 0 20px 20px;
@@ -118,7 +118,7 @@ body{
 
 .left-leg{
     margin: auto;
-    width: 35px;
+    width: 40px;
     height: 110px;
     margin-left: 10px;
     /* border: 2px solid black; */
@@ -149,8 +149,11 @@ body{
     0%{
         transform: rotate(0deg);
     }
+    50% {
+        transform: rotate(20deg);
+    }
     100%{
-        transform: rotate(40deg);
+        transform: rotate(0deg);
     }
 }
 
@@ -162,8 +165,11 @@ body{
     0%{
         transform: rotate(0deg);
     }
+    50%{
+        transform: rotate(-20deg);
+    }
     100%{
-        transform: rotate(-40deg);
+         transform: rotate(0deg);
     }
 }
 
@@ -173,11 +179,14 @@ body{
 }
 
 @keyframes rarm {
-    from{
+    0%{
         transform: rotate(0deg);
     }
-    to{
+    50%{
         transform: rotate(90deg);
+    }
+    100%{
+        transform: rotate(0deg);
     }
 }
 
@@ -187,11 +196,14 @@ body{
 }
 
 @keyframes larm {
-    from{
+    0%{
         transform: rotate(0deg);
     }
-    to{
+    50%{
         transform: rotate(-90deg);
+    }
+    100%{
+        transform: rotate(0deg);
     }
 }
 
@@ -200,11 +212,14 @@ body{
 }
 
 @keyframes width {
-    from{
+    0%{
         width: 200px;
     }
-    to{
+    50%{
         width: 250px;
+    }
+    100%{
+        width: 200px;
     }
 }
 
@@ -213,11 +228,14 @@ body{
 }
 
 @keyframes reye {
-    from{
+    0%{
         transform: translate(0px);
     }
     to{
         transform: translate(-30px);
+    }
+    10%{
+        transform: rotate(0px);
     }
 }
 
@@ -253,4 +271,4 @@ body{
         background-color: red;
     }
 
-}
+}*/
